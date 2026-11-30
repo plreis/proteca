@@ -3,7 +3,7 @@
 Sistema web para professores e gestores organizarem o uso dos Chromebooks e tablets fornecidos pelo governo, registrarem ocorrências e receberem orientação pedagógica assistida por IA.
 
 Trabalho final de **Desenvolvimento de Aplicações Web** (Engenharia de Computação, UTFPR), integrado ao projeto de extensão *Desenvolvimento de Aplicações Web baseadas em Inteligência Artificial para Apoio de Professores da Educação Básica*.
-
+- **slide:** [https://docs.google.com/presentation/d/1N2PTm9bhxwWm2tJgxNo1ByVO4GWXcfsK/edit?pli=1&slide=id.p1#slide=id.p1 ](https://docs.google.com/presentation/d/1N2PTm9bhxwWm2tJgxNo1ByVO4GWXcfsK/edit?usp=sharing&ouid=107263577475030599575&rtpof=true&sd=true)
 - **Dupla:** Pedro Lucas dos Reis Silva (RA 2272040) e Henrique Cois Farjado Gau (RA 2369133)
 - **Tema:** 12 — Problemas de segurança, controle e uso pedagógico dos dispositivos fornecidos pelo governo
 - **Repositório:** https://github.com/plreis/proteca
